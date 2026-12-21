@@ -104,22 +104,18 @@ export const DEFAULT_THEME_SETTINGS: MindSparQThemeSettings = {
     announcementLink: '/courses',
     announcementBg: '#2457D6',
     announcementDismissible: true,
-    ctaButtonText: 'Enroll Now',
+    ctaButtonText: 'Get Started',
     ctaButtonLink: '/contact',
     showCtaButton: true,
     customNavItems: [
-      { id: 'nav-home', label: 'Home', href: '/' },
       { id: 'nav-about', label: 'About', href: '/about' },
-      { id: 'nav-programs', label: 'Programs', href: '/programs' },
-      { id: 'nav-courses', label: 'Courses', href: '/courses' },
-      { id: 'nav-team', label: 'Faculty', href: '/team' },
+      { id: 'nav-learning', label: 'Learning', href: '/programs' },
       { id: 'nav-events', label: 'Events', href: '/events' },
-      { id: 'nav-blog', label: 'Blog', href: '/blog' },
-      { id: 'nav-contact', label: 'Contact', href: '/contact' }
+      { id: 'nav-insights', label: 'Insights', href: '/blog' }
     ]
   },
   footer: {
-    brandDescription: 'Empowering Minds, Sparking Innovation. Structured cognitive mathematics, robotics logic, and applied AI education in Nepal.',
+    brandDescription: 'Education, innovation and future-ready skills for the next generation.',
     registeredCenterText: 'Ward No. 11, Kalikanagar, Butwal, Rupandehi, Lumbini Province, Nepal',
     contactPhone: '+977 9857058666',
     contactEmail: 'mindsparqeducation@gmail.com',
@@ -129,32 +125,32 @@ export const DEFAULT_THEME_SETTINGS: MindSparQThemeSettings = {
     backgroundTheme: 'surface',
     columns: [
       {
-        id: 'col-programs',
-        title: 'Programs',
+        id: 'col-about',
+        title: 'About',
         links: [
-          { label: 'Abacus & Mental Math', href: '/programs' },
-          { label: 'Vedic Mathematics', href: '/programs' },
-          { label: 'Robotics & AI', href: '/programs' },
-          { label: 'Teacher Training', href: '/programs' }
+          { label: 'Our Story', href: '/about' },
+          { label: 'Mission & Vision', href: '/about#approach' },
+          { label: 'Leadership & Team', href: '/team' },
+          { label: 'Our Impact', href: '/about' }
         ]
       },
       {
-        id: 'col-platform',
-        title: 'Platform',
+        id: 'col-learning',
+        title: 'Learning',
         links: [
-          { label: 'Explore Courses', href: '/courses' },
-          { label: 'Upcoming Events', href: '/events' },
-          { label: 'Tech & Ed Blog', href: '/blog' },
-          { label: 'Student Login', href: '/login' }
+          { label: 'All Programs', href: '/programs' },
+          { label: 'Abacus & Mental Math', href: '/programs#abacus-mental-math' },
+          { label: 'AI Coding & Robotics', href: '/programs#ai-coding-robotics' },
+          { label: 'Course Catalog', href: '/courses' }
         ]
       },
       {
-        id: 'col-company',
-        title: 'Institutional',
+        id: 'col-connect',
+        title: 'Connect',
         links: [
-          { label: 'About MindSparQ', href: '/about' },
-          { label: 'Faculty & Mentors', href: '/team' },
-          { label: 'Contact & Inquiries', href: '/contact' },
+          { label: 'Events & Workshops', href: '/events' },
+          { label: 'Blog & Articles', href: '/blog' },
+          { label: 'Get Started', href: '/contact' },
           { label: 'Privacy Policy', href: '/privacy-policy' }
         ]
       }

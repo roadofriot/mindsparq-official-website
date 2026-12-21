@@ -70,7 +70,7 @@ export const Logo: React.FC<LogoProps> = ({ showTagline = false, className = '',
             textTransform: 'uppercase'
           }}
         >
-          {showTagline ? 'Empowering Minds, Sparking Innovation' : 'Education & Technology'}
+          {showTagline ? 'Empowering Minds. Inspiring Futures.' : 'Education & Technology'}
         </span>
       </div>
     </Link>
